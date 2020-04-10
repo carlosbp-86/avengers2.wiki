@@ -1,4 +1,4 @@
 ### Pasos
-1.xxx
-2.xxxx
+1. xxx
+2. xxxx
 `npm install`
